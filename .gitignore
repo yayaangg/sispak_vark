@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 *.log
 .DS_Store
 .env
@@ -25,3 +26,10 @@ _ide_helper.php
 Homestead.json
 Homestead.yaml
 Thumbs.db
+=======
+# Object file
+*.o
+
+# Ada Library Information
+*.ali
+>>>>>>> 8187addd622af3bda7ffa36c63ad5de41b897556
